@@ -1,0 +1,12 @@
+{
+  "CAM_01": {
+    "video_path": "data/videos/camera_01.avi",
+    "entrance_line_ratio": 0.5,
+    "line_margin": 10
+  },
+  "CAM_02": {
+    "video_path": "data/videos/camera_02.avi",
+    "entrance_line_ratio": 0.5,
+    "line_margin": 10
+  }
+}
